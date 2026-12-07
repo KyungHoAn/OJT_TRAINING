@@ -1,0 +1,13 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Java 컴파일 결과물
+out/
+*.class
+
+# macOS
+.DS_Store
+
+# 교육 미공개 소스
+/study/jb05/
