@@ -2,12 +2,18 @@ package quiz1212.md1212.no2;
 
 public class ExerciseTimeApp {
 	public static void main(String[] args) {
-		int a = 135;
-		int b = 60;
-		int c = 45;
-		System.out.println(a / 60 + "시간 " + a % 60 + "분");
-		System.out.println(b / 60 + "시간 " + b % 60 + "분");
-		System.out.println(c / 60 + "시간 " + c % 60 + "분");
+		System.out.println(convert(135));
+		System.out.println(convert(60));
+		System.out.println(convert(45));
 
+	}
+
+	public static String convert(int minutes){
+    	int hour = minutes / 60;
+		int minute = minutes % 60;
+
+		String result = hour + "시간" + minute + "분";
+
+		return result;
 	}
 }

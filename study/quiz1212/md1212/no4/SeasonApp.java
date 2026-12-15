@@ -2,9 +2,9 @@ package quiz1212.md1212.no4;
 
 public class SeasonApp {
 	public static void main(String[] args){
-		int i = 12;
+		int month = 123;
 
-		switch (i){
+		switch (month){
 			case 3:
 			case 4:
 			case 5:
@@ -24,6 +24,9 @@ public class SeasonApp {
 			case 1:
 			case 2:
 				System.out.println("겨울입니다.");
+				break;
+			default:
+				System.out.println("잘못된 계절입니다.");
 				break;
 		}
 

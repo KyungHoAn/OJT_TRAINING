@@ -1,14 +1,35 @@
 package quiz1212.md1212.no3;
 
 public class ExamApp {
-	public static void main(String[] args){
-    	int a = 90;
-		int b = 30;
+	public static boolean isPassed(int first, int second) {
 
-		if( a >= 40 && b >= 40 && (a + b)/2 >= 60){
-			System.out.println(a + " , " + b + " : " + "합격");
+		double avg = (first + second) / 2.0;
+
+		if (first >= 40 && second >= 40 && avg >= 60){
+			return true;
 		}else {
-			System.out.println(a + " , " + b + " : " + "불합격");
+			return false;
+		}
+	}
+
+	public static void main(String[] args){
+
+		if(isPassed(80, 50)) {
+			System.out.println("80, 50 : 합격");
+		}else {
+			System.out.println("80, 50 : 불합격");
+		}if(isPassed(100, 30)) {
+			System.out.println("100, 30 : 합격");
+		}else {
+			System.out.println("80, 50 : 불합격");
+		}if(isPassed(50, 50)) {
+			System.out.println("50, 50 : 합격");
+		}else {
+			System.out.println("80, 50 : 불합격");
+		}if(isPassed(60, 60)) {
+			System.out.println("60, 60 : 합격");
+		}else {
+			System.out.println("60, 60 : 불합격");
 		}
 	}
 }

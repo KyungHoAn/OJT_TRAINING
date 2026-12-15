@@ -7,13 +7,14 @@ public class DivisorApp {
 		System.out.println("개수 :" + result + " 개");
 	}
 
+
 	public static int printDivisors(int number) {
 		int count = 0;
 
-		System.out.print("약수: " );
+		System.out.println("약수 : ");
 
-		for (int i = 1; i <= number; i++){
-			if (number % i == 0) {
+		for(int i = 1; i <= number; i++){
+			if(number % i == 0){
 				System.out.print(i + " ");
 				count++;
 			}
@@ -23,4 +24,5 @@ public class DivisorApp {
 		return count;
 	}
 }
+
 

@@ -2,30 +2,22 @@ package quiz1212.md1212.no6;
 
 public class StepApp {
 	public static void main(String[] args){
+		int result = printProgress(3000, 10000);
 
-		int result = test1(3000, 12000);
-
-		System.out.println("달성" + result + " 일");
-
+		System.out.println("달성" + result + "일");
 	}
 
 
-	public static int test1(int daily, int and){
-		int day = 0;
+	public static int printProgress(int dailySteps, int target){
+	    int day = 0;
 		int total = 0;
 
-		while (total < and){
+		while (total < target){
+			day++;
+			total = total + dailySteps;
 
-			day = day + 1;
-
-			total = total + daily;
-
-			System.out.println(day + "일차 : " + total + " 걸음");
-
-
+			System.out.println(day + "일차 : " + total + "걸음");
 		}
 		return day;
-
-
 	}
 }
