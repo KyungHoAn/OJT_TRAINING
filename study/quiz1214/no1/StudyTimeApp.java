@@ -1,6 +1,6 @@
 package quiz1214.no1;
 
-public class Test {
+public class StudyTimeApp {
     public static void main(String[] args) {
         int[] minutes = {40, 60, 30, 90, 0, 120, 80};
 
@@ -15,29 +15,14 @@ public class Test {
 
             if (minutes[i] >= 60) {
                 total += 1;
-
-
             }
 
 
 
         }
-        System.out.println(sum);
-        System.out.println((float) sum / 7);
-        System.out.println(total);
-
-
-
-
-
-
-
-
-
-
-
-
-
+        System.out.println(sum + "분");
+        System.out.println((float) sum / 7 + "분");
+        System.out.println(total + "일");
 
 
     }
