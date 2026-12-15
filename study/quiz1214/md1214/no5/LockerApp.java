@@ -9,7 +9,7 @@ public class LockerApp {
 		int[] lockers = {0, 1, 0, 0, 1, 0};
 
 		while (true) {
-			System.out.println("1. 전체 조회  2. 사용 시작  3. 사용 종료  0. 종료");
+			System.out.print("1. 전체 조회  2. 사용 시작  3. 사용 종료  0. 종료");
 			System.out.print("메뉴 입력: ");
 			int menu = scanner.nextInt();
 
@@ -40,35 +40,35 @@ public class LockerApp {
 
 	// 전체 조회
 	public static void show(int[] lockers) {
-		for(int i = 0; i < lockers.length; i++){
-			if(lockers[i] == 0 ){
-				System.out.println((i + 1) + "번 사용가능");
+		for(int i = 1; i < lockers.length; i++){
+			if(lockers[i] == 1) {
+				System.out.println((i + 1) + "번 사용 가능");
 			}else {
-				System.out.println((i + 1) + "번 사용 중");
+				System.out.println((i + 1) + "번 사용중");
 			}
 		}
 	}
 
 	// 사용 시작
 	public static void start(int[] lockers, int number) {
-		int index = number -1;
+		int i = number -1;
 
-		if(lockers[index] == 1) {
+		if(lockers[i] == 1) {
 			System.out.println("이미 사용중");
 		}else {
-			lockers[index] = 1;
+			lockers[i] = 1;
 			System.out.println(number + "번 사용 시작");
 		}
 	}
 
 	// 사용 종료
 	public static void end(int[] lockers, int number) {
-		int index = number - 1;
+		int i = number - 1;
 
-		if (lockers[index] == 0) {
+		if (lockers[i] == 0) {
 			System.out.println("비어 있는 사물함입니다.");
 		} else {
-			lockers[index] = 0;
+			lockers[i] = 0;
 			System.out.println(number + "번 사물함 사용을 종료합니다.");
 		}
 	}
