@@ -35,7 +35,7 @@ manager.callNext();
 - cancel(String name)은 없으면 안내하고 있으면 삭제한다.
 - 입력 이름은 null이나 빈 문자열이 아니라고 가정한다. 각 처리 메서드는 void로 작성해도 된다.
 - 실행 클래스는 `WaitingApp`으로 작성한다.
-- [공통 안내](README.md)를 따른다. Scanner는 사용하지 않는다.
+- [공통 안내](../README.md)를 따른다. Scanner는 사용하지 않는다.
 
 ## 5. 실행 결과 예시
 
