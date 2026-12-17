@@ -34,7 +34,7 @@ manager.printSummary();
 - TaskManager에 addTask, completeTask, printAll, printSummary를 작성한다.
 - 번호는 양수, 제목은 비어 있지 않다고 가정한다.
 - 실행 클래스는 `TaskApp`으로 작성한다.
-- [공통 안내](README.md)를 따른다. Scanner는 사용하지 않는다.
+- [공통 안내](../README.md)를 따른다. Scanner는 사용하지 않는다.
 
 ## 5. 실행 결과 예시
 
